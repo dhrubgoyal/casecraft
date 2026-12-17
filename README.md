@@ -4,7 +4,7 @@ A responsive, browser-based fictional cybercrime investigation simulator built w
 
 ## Student project details
 
-- **Student:** Dhrub Gotyal
+- **Student:** Dhrub Goyal
 - **Enrollment ID:** ADTU/1/2025-29/BCSS/073
 - **Faculty Supervisor:** Raj Paul
 - **Project:** CaseCraft — Digital Investigation Bureau

@@ -221,7 +221,7 @@ INCIDENT: ${c.incident}
 COMPLETED: ${result.completedAt}
 
 INVESTIGATOR
-Name: Dhrub Gotyal
+Name: Dhrub Goyal
 Enrollment ID: ADTU/1/2025-29/BCSS/073
 Faculty Supervisor: Raj Paul
 
